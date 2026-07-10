@@ -1,3 +1,5 @@
+![SkyShade — Tag oder Nacht, SkyShade liefert.](assets/banner.svg)
+
 # ☀️🌙 SkyShade — Tag oder Nacht, SkyShade liefert.
 
 ## 🌅 Tagsüber
